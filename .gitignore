@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node.js
+node_modules/
+
+# App Lab cache and runtime state files (UNO Q)
+.cache/
+*.txt.tmp
+logs/
+
+# Secrets (never commit)
+.env
